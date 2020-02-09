@@ -1,0 +1,6 @@
+Welcome to the RenGULAR wiki!
+Wiki is an online help that covers many different subjects such as overview of concepts, frequently asked questions, possible issues, tutorial, setting up, and many more. This is what you should follow if you want to learn how RenGULAR works, especially how to get started, configure, and apply it into various work of storytelling.
+
+All wiki pages always apply to the **[latest RenGULAR release](https://github.com/chigix/rengular/releases)** only. If you'd like to see a wiki page in given fixed point of time (for example for a bit older RenGULAR release), use **[revisions](https://github.com/chigix/rengular/wiki/_history)** that are available on top of each page and pick a date that is appropriate for the date of your RenGULAR release. We keep all pages available for current, as well as previous major RenGULAR version.
+
+GitHub **[issues](https://github.com/chigix/rengular/issues)** page is mainly being used for RenGULAR development, especially in regards of bugs and enhancements.
