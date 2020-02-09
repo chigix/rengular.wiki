@@ -1,12 +1,12 @@
-* **[Home](https://github.com/chigix/rengular/wiki/Home-ja-JP)**
+* **[ホーム](https://github.com/chigix/rengular/wiki/Home-ja-JP)**
 
-## Core
+## 中枢機関
 
 * **[Network Context](https://github.com/chigix/rengular/wiki/Network-Context)**
-* **[Episode Simulation](https://github.com/chigix/rengular/wiki/Episode-Simulation)**
-* **[Schema Registry](https://github.com/chigix/rengular/wiki/Schema-Registry)**
+* **[時系列シミュレーション](https://github.com/chigix/rengular/wiki/Episode-Simulation)**
+* **[スキーマ登録](https://github.com/chigix/rengular/wiki/Schema-Registry)**
 
-## Primitive Components
+## 初期コンポネント
 
 * **[ChoiceMenu](https://github.com/chigix/rengular/wiki/ChoiceMenu)**
 * **[LayeredImage](https://github.com/chigix/rengular/wiki/LayeredImage)**
@@ -14,7 +14,7 @@
 * **[TextBox](https://github.com/chigix/rengular/wiki/Textbox)**
 * **[DigitalClock](https://github.com/chigix/rengular/wiki/DigitalClock)**
 
-## Prototype Components
+## 試作用コンポネント
 
 * **[EntryMenu](https://github.com/chigix/rengular/wiki/EntryMenu)**
 * **[EntryScene](https://github.com/chigix/rengular/wiki/EntryScene)**
